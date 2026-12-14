@@ -1,0 +1,74 @@
+{
+  "heading": "Atomic Identity and Properties",
+  "topics": [
+    {
+      "heading": "Atomic Identity and Properties",
+      "questions": [
+      {
+  "questionNo": 1,
+  "section": "short",
+  "marks": 2,
+  "question": ["Is it possible for the atom of an element to have one electron, one proton and no neutron? <br>If so, name the element."],
+  "text_area": "",
+  "answer": ["Yes, it is possible. An atom with one proton, one electron, and no neutron is <b>hydrogen</b>."]
+},
+{
+  "questionNo": 2,
+  "section": "short",
+  "marks": 2,
+  "question": ["Define atomic mass unit (u)."],
+  "text_area": "",
+  "answer": ["Atomic mass unit is a standard unit of mass used to express the mass of atoms. It is exactly equal to <b>one-twelfth (1/12th)</b> of the mass of the carbon-12 isotope."]
+},
+{
+  "questionNo": 3,
+  "section": "short",
+  "marks": 3,
+  "question": ["Explain the difference between atomic number and mass number. <br>Give an example to support your explanation."],
+  "text_area": "",
+  "answer": ["The <b>atomic number (Z)</b> is the number of protons in the nucleus of an atom. It identifies which element the atom is.<br>The <b>mass number (A)</b> is the total number of protons and neutrons in the nucleus.<br><b>For example:</b> A nitrogen atom has 7 protons and 7 neutrons:<br>Atomic number (Z) = 7<br>Mass number (A) = 7 + 7 = 14<br>So, the atomic number tells us the element, while the mass number tells us the total number of protons and neutrons."]
+},
+{
+  "questionNo": 4,
+  "section": "short",
+  "marks": 3,
+  "question": ["An atom contains 15 protons and 16 neutrons.<ol type = 'a'><li>Calculate the mass number (A).</li><li>Determine the atomic number (Z).</li><li>Identify the element and write its standard atomic notation.</li></ol>"],
+  "text_area": "",
+  "answer": ["<b>Mass number (A):</b><br>A = protons + neutrons<br>A = 15 + 16 = <b>31</b><br><br><b>Atomic number (Z):</b><br>Z = number of protons = <b>15</b><br><br><b>Element:</b> Atomic number 15 is <b>phosphorus (P)</b>.<br><br><b>Standard atomic notation:</b> <img  src = './assests/images/9.png' width = '20%' >"]
+},
+{
+  "questionNo": 5,
+  "section": "short",
+  "marks": 3,
+  "question": ["An atom contains 8 protons and 8 neutrons.<ol type = 'a'><li>Calculate the mass number (A).</li><li>Determine the atomic number (Z).</li><li>Identify the element and write its standard atomic notation.</li></ol>"],
+  "text_area": "",
+  "answer": ["<b>Mass number (A):</b><br>A = protons + neutrons<br>A = 8 + 8 = <b>16</b><br><br><b>Atomic number (Z):</b><br>Z = number of protons = <b>8</b><br><br><b>Element:</b> Atomic number 8 is <b>oxygen (O)</b>.<br><br><b>Standard atomic notation:</b> <img  src = './assests/images/10.png' width = '20%' >"]
+},
+{
+  "questionNo": 6,
+  "section": "short",
+  "marks": 2,
+  "question": ["A student writes the chemical symbol for aluminium as “AL”. <br>Explain what is incorrect about this symbol and write the correct chemical symbol."],
+  "text_area": "",
+  "answer": ["The symbol “AL” is incorrect because the first letter of a chemical symbol is written in uppercase, while the second letter, if present, must be lowercase.<br>The correct chemical symbol for aluminium is <b>Al</b>."]
+},
+{
+  "questionNo": 7,
+  "section": "long",
+  "marks": 5,
+  "question": ["Describe the rules used to write chemical symbols for elements. <br>Include an example for each rule."],
+  "text_area": "",
+  "answer": ["Chemical symbols are written according to the following rules:<ol><li>The symbol usually consists of the first one or two letters of the element’s name.<br><b>Example:</b> O for oxygen and Al for aluminium.</li><li>The first letter is always written in uppercase, and the second letter, if present, is written in lowercase.<br><b>Example:</b> Al for aluminium, not AL; Co for cobalt, not CO.</li><li>Sometimes, the first letter and another suitable letter from the element’s name are used.<br><b>Example:</b> Cl for chlorine, not Ch; Zn for zinc, not Zi.</li><li>Some symbols are derived from the element’s Latin, Greek, or German name.<br><b>Example:</b> Na for sodium from Natrium, K for potassium from Kalium, and Fe for iron from Ferrum.</li></ol>"]
+},
+{
+  "questionNo": 8,
+  "section": "long",
+  "marks": 5,
+  "question": ["Complete the following table:<br><table border='1' cellpadding='5' style='border-collapse:collapse;text-align:center'><tr><th>Atomic number</th><th>Mass number</th><th>Number of neutrons</th><th>Number of protons</th><th>Number of electrons</th><th>Name of atomic species / element</th></tr><tr><td>9</td><td>______</td><td>10</td><td>______</td><td>______</td><td>______</td></tr><tr><td>16</td><td>32</td><td>______</td><td>______</td><td>______</td><td>Sulphur</td></tr><tr><td>______</td><td>24</td><td>______</td><td>12</td><td>______</td><td>______</td></tr><tr><td>______</td><td>1</td><td>0</td><td>1</td><td>______</td><td>______</td></tr><tr><td>______</td><td>4</td><td>2</td><td>______</td><td>______</td><td>Helium</td></tr><tr><td>3</td><td>______</td><td>4</td><td>______</td><td>______</td><td>______</td></tr><tr><td>4</td><td>9</td><td>______</td><td>______</td><td>______</td><td>______</td></tr></table>"],
+  "input": ["","","","","","","","","","","","","","","","","","","","","","","","",""],
+  "answer": ["19","9","9","Fluorine","16","16","16","12","12","12","Magnesium","1","1","Hydrogen","2","2","2","7","3","3","Lithium","5","4","4","Beryllium"]
+}
+      ]
+    }
+  ]
+}
